@@ -6,7 +6,8 @@
 <br />
 <br />
 1. In your terminal, type in `python ScoringSysCMD.py` to run the terminal version of PyPC
-
+<br />
+<br />
 In addition to this test, there is a way you can get your computers in information/specs (e.g., CPU info). To do this:
 <br />
 <br />
