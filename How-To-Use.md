@@ -2,6 +2,10 @@
 1. Load up the `scoreSys.py` file in your project
 2. Call the function, `.allTests(letter list, int a, int b, number list)`
 <br />
+-OR-
+<br />
+1. In your terminal, type in `python ScoringSysCMD.py` to run the terminal version of PyPC
+
 In addition to this test, there is a way you can get your computers in information/specs (e.g., CPU info). To do this:
 <br />
 <br />
